@@ -1,4 +1,7 @@
 {{- if .Values.ingress.enabled -}}
+{{- if not .Values.ingress.hosts -}}
+{{- fail "ingress.hosts must contain at least one host when ingress.enabled is true" -}}
+{{- end -}}
 {{- $fullName := include "dope.fullname" . -}}
 {{- $servicePort := .Values.service.port -}}
 apiVersion: networking.k8s.io/v1
@@ -21,7 +24,7 @@ spec:
   {{- end }}
   rules:
     {{- range .Values.ingress.hosts }}
-    - host: {{ .host | quote }}
+    - host: {{ required "ingress.hosts[].host must be set" .host | quote }}
       http:
         paths:
           {{- range .paths }}

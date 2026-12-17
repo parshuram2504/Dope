@@ -9,16 +9,18 @@ Install the chart from the repository root:
 helm install dope ./helm-chart
 ```
 
-By default, the chart creates a single-replica Deployment and an internal
-ClusterIP Service. To expose the site through an Ingress, create an override
-values file:
+By default, the chart creates a single-replica Deployment, an internal
+ClusterIP Service, and an Ingress for `dope.local`. This is a local hostname,
+not a purchased domain. To access the site, make `dope.local` resolve to the
+reachable IP of your ingress controller (for example, add it to your machine's
+hosts file). You can change the hostname with an override values file:
 
 ```sh
 cat > ingress-values.yaml <<'EOF'
 ingress:
   enabled: true
   hosts:
-    - host: dope.example.com
+    - host: dope.local
       paths:
         - path: /
           pathType: Prefix
@@ -26,6 +28,8 @@ EOF
 
 helm upgrade --install dope ./helm-chart -f ingress-values.yaml
 ```
+
+Once `dope.local` resolves to the ingress controller, open `http://dope.local`.
 
 Override chart settings with `--set` or a values file. For example, set
 `image.tag` to deploy a different Docker image version. To remove the release,

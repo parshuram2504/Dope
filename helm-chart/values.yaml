@@ -17,7 +17,7 @@ ingress:
   className: nginx
   annotations: {}
   hosts:
-    - host:
+    - host: dope.local
       paths:
         - path: /
           pathType: Prefix
