@@ -13,7 +13,7 @@ service:
   port: 80
 
 ingress:
-  enabled: false
+  enabled: true
   className: nginx
   annotations: {}
   hosts:
