@@ -24,7 +24,8 @@ spec:
   {{- end }}
   rules:
     {{- range .Values.ingress.hosts }}
-    - host: {{ required "ingress.hosts[].host must be set" .host | quote }}
+    {{- if .host }}
+    - host: {{ .host | quote }}
       http:
         paths:
           {{- range .paths }}
@@ -36,5 +37,18 @@ spec:
                 port:
                   number: {{ $servicePort }}
           {{- end }}
+    {{- else }}
+    - http:
+        paths:
+          {{- range .paths }}
+          - path: {{ .path }}
+            pathType: {{ .pathType }}
+            backend:
+              service:
+                name: {{ $fullName }}
+                port:
+                  number: {{ $servicePort }}
+          {{- end }}
+    {{- end }}
     {{- end }}
 {{- end }}
