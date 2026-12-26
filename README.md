@@ -1,5 +1,5 @@
 # Dope
-Dope is a ecommerce application
+Dope is a ecommerce application.
 
 ## Deploy with Helm
 
