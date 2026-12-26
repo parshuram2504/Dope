@@ -130,24 +130,97 @@ nav a {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 40px;
+    counter-reset: product;
+}
+
+.product {
+    position: relative;
+    overflow: hidden;
+    padding: 14px;
+    border: 1px solid #e9e5df;
+    background: linear-gradient(145deg, #fff, #f8f6f3);
+    counter-increment: product;
+}
+
+.product::before {
+    content: "0" counter(product);
+    position: absolute;
+    z-index: 1;
+    top: 24px;
+    right: 24px;
+    display: grid;
+    width: 38px;
+    aspect-ratio: 1;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 50%;
+    background: rgba(17, 17, 17, 0.68);
+    color: white;
+    font-size: 11px;
+    letter-spacing: 1px;
 }
 
 .product img {
+    display: block;
     width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    background: linear-gradient(145deg, #f3f0eb, #e6e1d9);
     transition: transform 0.5s;
 }
 
 .product img:hover {
-    transform: scale(1.1);
+    transform: scale(1.04);
 }
 
 /* Banner */
 .banner {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
     height: 70vh;
-    background: linear-gradient(120deg, #111, #444);
+    min-height: 360px;
+    background:
+        radial-gradient(ellipse at 50% 50%, rgba(166, 119, 72, 0.17), transparent 44%),
+        linear-gradient(120deg, #111, #333);
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+.banner::before,
+.banner::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.banner::before {
+    content: "DOPE";
+    inset: 50% 0 auto;
+    color: transparent;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(7rem, 22vw, 22rem);
+    letter-spacing: 0.08em;
+    line-height: 1;
+    text-align: center;
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.14);
+    transform: translateY(-50%);
+}
+
+.banner::after {
+    width: min(52vw, 540px);
+    aspect-ratio: 1;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 50%;
+    box-shadow: 0 0 0 34px rgba(255, 255, 255, 0.025), 0 0 0 68px rgba(255, 255, 255, 0.015);
+    animation: hero-ring-drift 34s linear infinite reverse;
+}
+
+.banner-text {
+    position: relative;
+    z-index: 1;
 }
 
 .banner-text h1 {
