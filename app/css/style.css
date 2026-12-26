@@ -163,6 +163,7 @@ nav a {
 .product img {
     display: block;
     width: 100%;
+    height: auto;
     aspect-ratio: 4 / 5;
     object-fit: cover;
     background: linear-gradient(145deg, #f3f0eb, #e6e1d9);

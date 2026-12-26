@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="800" viewBox="0 0 640 800">
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e7e9e3"/>
+      <stop offset="1" stop-color="#d4dbd3"/>
+    </linearGradient>
+    <linearGradient id="cotton" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#879c91"/>
+      <stop offset=".52" stop-color="#72877d"/>
+      <stop offset="1" stop-color="#5c7168"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-20%" width="160%" height="150%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+  <rect width="640" height="800" fill="url(#backdrop)"/>
+  <circle cx="155" cy="158" r="93" fill="#fff" opacity=".25"/>
+  <path d="M58 665h524" stroke="#afb8ad" stroke-opacity=".55"/>
+  <ellipse cx="320" cy="660" rx="184" ry="25" fill="#303b35" opacity=".17" filter="url(#shadow)"/>
+  <path d="m250 179-70 22-91 74 61 119 51-27-1 214q120 34 240 0l-1-214 51 27 61-119-91-74-70-22q-9 53-50 53t-50-53z" fill="url(#cotton)" stroke="#52685f" stroke-linejoin="round" stroke-width="5"/>
+  <path d="m250 179-70 22-91 74 61 119 51-27-1-57m260 0-1 57 51 27 61-119-91-74-70-22" fill="none" stroke="#aab9ae" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".75" stroke-width="4"/>
+  <path d="M270 187q8 63 50 63t50-63" fill="none" stroke="#52685f" stroke-width="12"/>
+  <path d="M277 187q10 50 43 50t43-50" fill="none" stroke="#c2cbc1" stroke-width="3"/>
+  <path d="M208 368v193m224-193v193m-216 19q104 23 208 0" fill="none" stroke="#b5c1b6" stroke-linecap="round" stroke-opacity=".66" stroke-width="3"/>
+  <rect x="304" y="338" width="32" height="25" rx="2" fill="#e1d7c4" opacity=".9"/>
+  <path d="M309 344h22m-22 6h18m-18 6h12" stroke="#6b756d" stroke-width="2"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="800" viewBox="0 0 640 800">
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f1ece4"/>
+      <stop offset="1" stop-color="#ddd5c9"/>
+    </linearGradient>
+    <linearGradient id="upper" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fffdf8"/>
+      <stop offset="1" stop-color="#d8d0c3"/>
+    </linearGradient>
+    <linearGradient id="sole" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f9f5ed"/>
+      <stop offset="1" stop-color="#c5b9a8"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-30%" width="150%" height="170%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+  <rect width="640" height="800" fill="url(#backdrop)"/>
+  <circle cx="477" cy="180" r="112" fill="#fff" opacity=".26"/>
+  <path d="M54 610h532" stroke="#b9afa1" stroke-opacity=".55"/>
+  <ellipse cx="322" cy="612" rx="211" ry="27" fill="#352f28" opacity=".18" filter="url(#shadow)"/>
+  <g transform="rotate(-8 320 450)">
+    <path d="M129 490q39-14 68-48l70-91q17-22 45-12l46 18q24 10 36 33l28 52q18 33 62 44l48 14q24 7 28 31l4 24q-2 20-30 25l-354 8q-61 1-71-25-8-22 20-73z" fill="url(#upper)" stroke="#8f8577" stroke-linejoin="round" stroke-width="5"/>
+    <path d="M119 542q122 18 261 0 130-16 186-6l-2 35q-4 22-34 26l-357 5q-65 0-76-24-9-18 22-36z" fill="url(#sole)" stroke="#a39785" stroke-linejoin="round" stroke-width="5"/>
+    <path d="m267 366 79 24 44 66-118 8-61-32z" fill="#9b7354" stroke="#71543e" stroke-width="4"/>
+    <path d="m204 446 63 18 123-8m-181-34 77 17m-53-49 61 26" fill="none" stroke="#b28b68" stroke-linecap="round" stroke-width="7"/>
+    <path d="m312 419 30-19m-41 37 31-20m-43 38 30-20" stroke="#f8f3e9" stroke-linecap="round" stroke-width="5"/>
+    <path d="M138 529q180 17 422-9m-430 28q183 14 424-7" fill="none" stroke="#aa9c88" stroke-linecap="round" stroke-width="3"/>
+    <path d="m423 497 41 13m-357 38 4-13m35 18 5-13m34 15 5-13m34 11 5-13m34 10 5-13m34 8 5-13m34 6 5-13m34 4 5-13m34 1 5-13m34-1 5-13" stroke="#b7a995" stroke-linecap="round" stroke-width="3"/>
+  </g>
+</svg>
