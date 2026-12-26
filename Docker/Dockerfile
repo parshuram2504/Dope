@@ -1,6 +1,6 @@
 FROM ubuntu:24.04
 
-# Install Apache2
+# Install Apache2 server
 RUN apt-get update && \
     apt-get install -y apache2 && \
     apt-get clean && \
